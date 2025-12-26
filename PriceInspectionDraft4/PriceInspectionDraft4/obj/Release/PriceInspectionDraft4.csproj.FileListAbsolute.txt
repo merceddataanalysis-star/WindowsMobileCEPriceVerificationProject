@@ -1,0 +1,17 @@
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\bin\Release\PriceInspectionDraft4.exe
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\bin\Release\PriceInspectionDraft4.pdb
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\bin\Release\Symbol.Barcode.dll
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\bin\Release\Symbol.dll
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\bin\Release\Symbol.xml
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\bin\Release\Symbol.Barcode.xml
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\ResolveAssemblyReference.cache
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.FinishInspection.resources
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.Form1.resources
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.PopupForm.resources
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.Properties.Resources.resources
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.UpcPopupForm.resources
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.csproj.GenerateResource.Cache
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.exe
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.pdb
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\bin\Release\System.Data.SqlServerCe.dll
+C:\Users\blawr\Documents\Visual Studio 2008\Projects\PriceInspectionDraft4\PriceInspectionDraft4\obj\Release\PriceInspectionDraft4.InspectionHeaderForm.resources
